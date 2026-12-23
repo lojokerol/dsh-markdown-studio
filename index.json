@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "title": "dsh-markdown-studio plugin index",
+  "description": "DSH 回复显示增强：可自定义 Markdown 主题配色（预设 + AI 调色）与 Mermaid 图表渲染。",
+  "metadata": {
+    "categories": {
+      "developer-tools": {
+        "title": {
+          "en": "Developer tools",
+          "zh": "开发工具"
+        }
+      }
+    },
+    "labels": {
+      "dsh-plugin": {
+        "title": {
+          "en": "DSH plugin",
+          "zh": "DSH 插件"
+        }
+      }
+    },
+    "sortKeys": {
+      "updated": {
+        "title": {
+          "en": "Last updated",
+          "zh": "最近更新"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-markdown-studio",
+      "title": "dsh-markdown-studio",
+      "description": "DSH 回复显示增强：可自定义 Markdown 主题配色（预设 + AI 调色）与 Mermaid 图表渲染。",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNWVlN2ZmIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiM4YjVjZjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlYzQ4OTkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzExMTgyNyIvPjxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1NiIgcng9IjEzIiBmaWxsPSJ1cmwoI2cpIiBvcGFjaXR5PSIuOTIiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5EPC90ZXh0Pjwvc3ZnPg==",
+      "author": "",
+      "homepage": "https://github.com/lojokerol/dsh-markdown-studio",
+      "repository": {
+        "url": "https://github.com/lojokerol/dsh-markdown-studio"
+      },
+      "metadata": {
+        "category": "developer-tools",
+        "keywords": [
+          "dsh",
+          "dsh-plugin"
+        ],
+        "labels": [
+          "dsh-plugin"
+        ],
+        "sortKeys": {
+          "updated": 1797993643
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797993643,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lojokerol/dsh-markdown-studio",
+            "commit": "13ca2cb43035b1f4d0c7e94a52b949dfbf8ecc66"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ]
+    }
+  ]
+}
