@@ -1,0 +1,6 @@
+# dsh-markdown-studio bundle patch: inserts the dual-face plugin row into the
+# web profile roster. The Node half registers the theme API + AI color tools;
+# the dsh.client declaration loads the browser half into the Web GUI.
+- insert:
+    - id: markdown-studio
+      name: 'dsh-markdown-studio'
